@@ -7,3 +7,4 @@
     * Pull request: ![image](https://github.com/Hubert51/AutoGrading/blob/master/sample/static/readme_image/location_of_pull.png)
 + Digit recognition
     * [Simple Digit Recognition OCR in OpenCV-Python](https://stackoverflow.com/questions/9413216/simple-digit-recognition-ocr-in-opencv-python)
+    * [整理一下看过的图像识别的文章（人脸、车牌、验证码）](http://www.cnblogs.com/yymn/p/4716160.html)
